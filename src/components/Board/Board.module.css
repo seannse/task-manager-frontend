@@ -32,6 +32,13 @@ h2 {
   margin-bottom: 6px;
 }
 
+.buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
 .board_btn {
   align-self: flex-start;
   background-color: #4f46e5;

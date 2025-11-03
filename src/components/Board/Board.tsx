@@ -117,7 +117,7 @@ function Board() {
           />
         )}
       </div>
-      <div>
+      <div className={styles.buttons}>
         <button className={styles.board_btn} onClick={() => dispatch(openBoardModal(true))}>
           Edit Board
         </button>

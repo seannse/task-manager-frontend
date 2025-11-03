@@ -1,0 +1,35 @@
+.task {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.taskButtons {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.editBtn,
+.deleteBtn {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.editBtn:hover {
+  background-color: #e3f2fd;
+  border-color: #90caf9;
+}
+
+.deleteBtn:hover {
+  background-color: #ffebee;
+  border-color: #ef9a9a;
+}
